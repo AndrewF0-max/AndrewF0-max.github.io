@@ -51,9 +51,9 @@ createCollectable("max", 1350, 180);
     // TODO 4 - Create Cannons
 createCannon("top", 100, 2000);
 createCannon("left", 680, 100);
-createCannon("left", 500, 1000 )
-createCannon("left", 300, 3000)
-createCannon("top", 800, 2000)
+createCannon("left", 500, 1000);
+createCannon("left", 300, 3000);
+createCannon("top", 800, 2000);
 
     
     
